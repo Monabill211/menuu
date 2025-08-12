@@ -1,0 +1,85 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  background: #161614a8;
+  padding: 10px;
+  align-items: center;
+}
+
+.logo {
+  color: #fcbf49;
+}
+.servse {
+  color: #f8f9fa;
+  display: flex;
+  gap: 115px;
+  cursor: pointer;
+  align-items: center;
+}
+.servse h3:hover {
+  color: #fcbf49;
+}
+
+.hotline {
+  display: flex;
+  align-items: center;
+}
+.hotline h2 {
+  color: #e63946;
+}
+h5 {
+  color: white;
+}
+
+@media (max-width: 991px) {
+  .servse {
+    display: none;
+  }
+}
+@media (min-width: 991px) {
+  .toggle-servse {
+    display: none;
+  }
+}
+@media (max-width: 991px) {
+  .toggle-servse {
+    display: block;
+  }
+}
+.toggle-servse {
+  color: white;
+  cursor: pointer;
+}
+.show {
+  position: absolute;
+  background: white;
+  height: 100vh;
+  width: 200px;
+  top: 0;
+  z-index: 100;
+}
+.show h1 {
+  position: absolute;
+  background: white;
+  left: -23px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+.show .servse2 {
+  margin-top: 60px;
+  display: flex;
+  gap: 25px;
+  flex-direction: column;
+  font-size: 20px;
+}
+.show .servse2 h3 {
+  cursor: pointer;
+}
+.show .servse2 h3:hover {
+  color: #fcbf49;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
