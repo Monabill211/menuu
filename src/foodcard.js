@@ -63,13 +63,11 @@ export default function FoodCard({
           <div className="popup-content" onClick={(e) => e.stopPropagation()}>
             <img src={image} alt={name} />
             <div style={{ display: "flex", flexDirection: "column" }}>
-              <h2 style={{ fontSize: "42px", color: "rgb(255, 204, 0)" }}>
+              <h2 style={{ fontSize: "35px", color: "rgb(255, 204, 0)" }}>
                 {name}
               </h2>
               <p style={{ color: "#c9c9c9" }}>{description}</p>
-              <p
-                style={{ color: "#ffcc00", margin: "10px 0", fontSize: "22px" }}
-              >
+              <p style={{ color: "#ffcc00", fontSize: "22px" }}>
                 السعر: {price} جنيه
               </p>
               <div
@@ -155,7 +153,7 @@ export default function FoodCard({
             {/* اختيارات */}
 
             {/* أزرار */}
-            <div style={{ marginTop: "230px" }}>
+            <div style={{ marginTop: "185px" }}>
               <button
                 onClick={addToCart}
                 style={{
@@ -179,7 +177,7 @@ export default function FoodCard({
                   position: "absolute",
                   top: "10px",
                   right: "15px",
-                  fontSize: "24px",
+                  fontSize: "40px",
                   fontWeight: "bold",
                   background: "none",
                   color: "#e63946",

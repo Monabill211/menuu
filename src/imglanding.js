@@ -21,7 +21,6 @@ function App() {
 
   return (
     <div style={{ width: "80%", margin: "auto", marginTop: "50px" }}>
-      <h2 style={{ textAlign: "center" }}>Landing Page Slider</h2>
       <Slider {...settings}>
         {images.map((img, i) => (
           <div key={i}>

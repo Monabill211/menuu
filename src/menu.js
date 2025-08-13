@@ -56,9 +56,10 @@ export default function Meenu() {
     message += `\n✅ الإجمالي: ${total} جنيه`;
     message += `\n\n👤 الاسم: ${userDetails.name}\n📞 رقم الهاتف: ${userDetails.phone}\n📍 العنوان: ${userDetails.address} ملوحظه:${userDetails.mlhozh}`;
 
-    const encodedMessage = encodeURIComponent(message);
-    window.open(`https://wa.me/?text=${encodedMessage}`, "_blank");
-    setShowOrderPopup(false);
+    const whatsappURL = `https://wa.me/201110094460?text=${encodeURIComponent(
+      message
+    )}`;
+    window.open(whatsappURL, "_blank");
   };
 
   const totalPrice = cartItems.reduce(

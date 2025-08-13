@@ -62,7 +62,7 @@ export default function CartPage() {
     message += `\n✅ الإجمالي: ${totalPrice} جنيه`;
     message += `\n\n👤 الاسم: ${userDetails.name}\n📞 رقم الهاتف: ${userDetails.phone}\n📍 العنوان: ${userDetails.address} ملوحظه:${userDetails.mlhozh}`;
 
-    const whatsappURL = `https://wa.me/201234567890?text=${encodeURIComponent(
+    const whatsappURL = `https://wa.me/201110094460?text=${encodeURIComponent(
       message
     )}`;
     window.open(whatsappURL, "_blank");

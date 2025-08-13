@@ -9,12 +9,18 @@ function Offer() {
         name="برجر و تشكين"
         description=" برجر و 5 قطع فريد تشكين"
         price="250"
+        Spicy="حار"
+        Medium="وسط"
+        Normal="عادي"
       />
       <FoodCard
         image={Img}
         name="برجر و تشكين"
         description=" برجر و 5 قطع فريد تشكين"
         price="250"
+        Spicy="حار"
+        Medium="وسط"
+        Normal="عادي"
       />
     </div>
   );

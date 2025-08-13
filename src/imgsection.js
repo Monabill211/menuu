@@ -51,7 +51,7 @@ export default function CircleGallery() {
               height: "130px",
               borderRadius: "50%",
               objectFit: "cover",
-              border: "2px solid #ff6f00",
+              border: "2px solid #e63946",
               cursor: "pointer",
             }}
           />

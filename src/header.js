@@ -82,7 +82,7 @@ function Header() {
         >
           LOGO
         </div>
-        <div className="servse2">
+        <div className="servse2" onClick={() => setTimeout(handl, 10)}>
           <Link to="/">
             <h3>الرئسية</h3>
           </Link>

@@ -6,6 +6,11 @@
   align-items: center;
 }
 
+@media (max-width: 991px) {
+  .header {
+    padding: 0;
+  }
+}
 .logo {
   color: #fcbf49;
 }
@@ -69,7 +74,7 @@ h5 {
 .show .servse2 {
   margin-top: 60px;
   display: flex;
-  gap: 25px;
+  gap: 15px;
   flex-direction: column;
   font-size: 20px;
 }
