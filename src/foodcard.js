@@ -61,7 +61,15 @@ export default function FoodCard({
       {showPopup && (
         <div className="popup-overlay" onClick={() => setShowPopup(false)}>
           <div className="popup-content" onClick={(e) => e.stopPropagation()}>
-            <img src={image} alt={name} />
+            <img
+              src={image}
+              alt={name}
+              style={{
+                width: " 200px",
+                height: "180px",
+                margin: "5px auto",
+              }}
+            />
             <div style={{ display: "flex", flexDirection: "column" }}>
               <h2 style={{ fontSize: "35px", color: "rgb(255, 204, 0)" }}>
                 {name}
